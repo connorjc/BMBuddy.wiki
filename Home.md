@@ -20,9 +20,9 @@ On this wiki page you will see all updates relating to the various scrapers and 
   - [x] Begin hosting website
 * 11/5 - 11/11:
   - [ ] Create MySQL database
-  - [ ] Create a Buycott scraper
+  - [x] Create a Buycott scraper
   - [ ] Populate database with grocery data
-  - [ ] Implement product lookup utilizing database, Buycott scraper, and Walmart API
+  - [x] Implement product lookup utilizing database, Buycott scraper, and Walmart API
   - [ ] Populate database with houses/users
 * 11/12 - 11/18:
   - [ ] Implement login ability for each house/admin users
