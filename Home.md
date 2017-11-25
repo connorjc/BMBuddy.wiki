@@ -25,7 +25,7 @@ On this wiki page you will see all updates relating to the various scrapers and 
   - [x] Implement product lookup utilizing database, Buycott scraper, and Walmart API
   - [ ] Populate database with houses/users
 * 11/12 - 11/18:
-  - [ ] Implement login ability for each house/admin users
+  - [x] Implement login ability for each house/admin users
   - [ ] Implement lists (wishlist, shopping list, purchased list)
   - [ ] Finish UI on hosted site
 * 11/19 - 11/25:
